@@ -1,0 +1,6 @@
+g++ -Wall -c TestDrapeau.cpp
+g++ -Wall -c OutilsCreationImage.cpp
+
+ensuite on combine les 2 fichiers .0 pour obtenir l'image:
+g++ TestDrapeau.o OutilsCreationImage.o -o TestDrapeau.exe
+
